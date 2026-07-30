@@ -157,4 +157,163 @@ function deleteFromCart(price) {
 </body>
 </html>
 </body>
+</html><!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="adam.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adam's Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+    <div class="logo">
+        🛍️ <span>Adam's Store</span>
+    </div>
+</header>
+
+<main class="container">
+
+    <section class="products">
+
+        <div class="card">
+            <img src="IMG_E6686.JPG" alt="iPhone" >
+            <h3>iPhone</h3>
+            <p>₦1,500,000</p>
+            <button onclick="addToCart(1500000)">Add to Cart</button>
+            <button class="delete-btn" onclick="deleteFromCart(1500000)">Remove</button>
+        </div>
+
+        <div class="card">
+            <img src="XSII8555.PNG" alt="Laptop">
+            <h3>Laptop</h3>
+            <p>₦850,000</p>
+            <button onclick="addToCart(850000)">Add to Cart</button>
+            <button class="delete-btn" onclick="deleteFromCart(850000)">Remove</button>
+        </div>
+
+        <div class="card">
+            <img src="RIZL4586.PNG" alt="Headset">
+            <h3>Wireless Headset</h3>
+            <p>₦45,000</p>
+            <button onclick="addToCart(45000)">Add to Cart</button>
+            <button class="delete-btn" onclick="deleteFromCart(45000)">Remove</button>
+        </div>
+
+        <div class="card">
+            <img src="IMG_E6685.JPG" alt="PERFUMES">
+            <h3>Body Perfume</h3
+            <p>₦80,000</p>
+            <button onclick="addToCart(80000)">Add to Cart</button>
+            <button class="delete-btn" onclick="deleteFromCart(80000)">Remove</button>
+        </div>
+
+        <div class="card">
+            <img src="JBHL8796.PNG" alt="SHOES" >
+            <h3>Sneakers</h3>
+            <p>₦65,000</p>
+            <button onclick="addToCart(65000)">Add to Cart</button>
+            <button class="delete-btn" onclick="deleteFromCart(65000)">Remove</button>
+        </div>
+
+        <div class="card">
+            <img src="IHLK4567.PNG" alt="WATCH">
+            <h3>Wristwatch</h3>
+            <p>₦120,000</p>
+            <button onclick="addToCart(120000)">Add to Cart</button>
+            <button class="delete-btn" onclick="deleteFromCart(120000)">Remove</button>
+        </div>
+
+        <div class="card">
+            <img src="IMG_E6684.JPG" alt="EAR PODs">
+            <h3>Ear Pods</h3>
+            <p>₦25,000</p>
+            <button onclick="addToCart(25000)">Add to Cart</button>
+            <button class="delete-btn" onclick="deleteFromCart(25000)">Remove</button>
+        </div>
+
+        <div class="card">
+            <img src="BKUS9071.PNG" alt="ROUNDNECK">
+            <h3>Roundneck</h3>
+            <p>₦35,000</p>
+            <button onclick="addToCart(35000)">Add to Cart</button>
+            <button class="delete-btn" onclick="deleteFromCart(35000)">Remove</button>
+        </div>
+
+        <div class="card">
+            <img src="VNFG3766.PNG" alt="BAG">
+            <h3>Bag</h3>
+            <p>₦250,000</p>
+            <button onclick="addToCart(250000)">Add to Cart</button>
+            <button class="delete-btn" onclick="deleteFromCart(25000)">Remove</button>
+        </div>
+
+    </section>
+
+    <aside class="cart">
+        <h2>Your Cart</h2>
+
+        <div class="cart-box">
+            <p>Items: <span id="items">0</span></p>
+            <h3>Total: ₦<span id="total">0</span></h3>
+        </div>
+    </aside>
+
+</main>
+
+<footer>
+    © 2026 Adam Store. All Rights Reserved.
+</footer>
+
+<script>
+
+let items=0;
+let total=0;
+
+function addToCart(price){
+
+items++;
+total+=price;
+
+document.getElementById("items").textContent=items;
+document.getElementById("total").textContent=total.toLocaleString();
+
+}
+
+function deleteFromCart(price) {
+
+    if (items > 0) {
+
+        if (total >= price) {
+
+            items--;
+            total -= price;
+
+        }
+
+    } else {
+
+        alert("Your cart is already empty.");
+
+    }
+
+    document.getElementById("items").textContent = items;
+    document.getElementById("total").textContent = total.toLocaleString();
+
+}
+
+</script>
+
+</body>
+</html>
+</body>
 </html>
